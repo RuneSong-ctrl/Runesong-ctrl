@@ -49,7 +49,7 @@
 - 🍔 [Omnifood](https://project-omnifood-website.netlify.app) – Responsive landing page for a modern food delivery service  
 - 🏆 [ITCC 2025 Official Website](https://itcc.hmtiudayana.id) – Event website for the largest IT competition in Bali  
 - 🎮 [ITESEGA 2025 Official Website](https://itesega.hmtiudayana.id) – Official site for ITESEGA competition  
-- 🛠️ [BUILD-IT 2025 Website](https://buildit.hmtiudayana.id) – Tech event website  
+- 🛠️ [BUILD-IT 2025 Website](https://buildit.hmtiudayana.id) – Basic Understanding on TI Udayana
 - 💡 [TECART Official Website](https://tecart.my.id) – Creative tech community website  
 
 ---
