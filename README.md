@@ -5,13 +5,15 @@
 
 ## 👨‍💻 About Me
 - 🌱 I’m currently learning **React, Vue, TailwindCSS**  
-- 💻 Interested in **Web Development (Frontend)** and **UI/UX**  
-- 🔌 Also exploring **ESP32** and embedded systems  
-- ✨ Always open to learning and trying new tech!  
+- 💻 Passionate about **Frontend Web Development** and **UI/UX**  
+- 🔌 Exploring **ESP32** and embedded systems  
+- 🖥️ Can deploy & manage servers (Ubuntu, CloudPanel, Hostinger, DigitalOcean)  
+- ✨ Always curious, always learning!  
 
 ---
 
 ## 🛠 Tech Stack (Still Learning 📚)
+
 **Languages**  
 ![C](https://img.shields.io/badge/-C-blue?style=flat&logo=c) 
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B) 
@@ -27,15 +29,28 @@
 **Other**  
 ![UI/UX](https://img.shields.io/badge/-UI%2FUX-ff69b4?style=flat&logo=figma)  
 ![ESP32](https://img.shields.io/badge/-ESP32-03234B?style=flat&logo=esphome)  
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)  
+![Server Hosting](https://img.shields.io/badge/-Server%20Hosting-2E8B57?style=flat&logo=ubuntu)  
 
 ---
 
-## 🌱 Projects (Learning Journey)
+## 🌱 Learning Projects
 - 🔹 [Sumlify](https://github.com/RuneSong-ctrl/sumlify) – AI-powered article summarizer  
 - 🔹 [Luna](https://github.com/RuneSong-ctrl/luna) – AI chatbot inspired by Gemini  
 - 🔹 [Instagram Clone](https://github.com/RuneSong-ctrl/instagram-clone) – practicing full-stack dev  
-- 🔹 [Restaurant Landing Page](https://github.com/RuneSong-ctrl/restaurant-landing-page) – first UI/UX project  
-- 🔹 [Blog Website](https://github.com/RuneSong-ctrl/blog-website) – learning frontend & styling  
+- 🔹 [Restaurant Landing Page](https://github.com/RuneSong-ctrl/Little-Lemon) – first UI/UX project  
+- 🔹 [Blog Website](https://github.com/RuneSong-ctrl/InsightFief) – learning frontend & styling  
+
+---
+
+## 🌐 Featured Projects
+🌟 Some of my highlighted works:  
+
+- 🍔 [Omnifood](https://project-omnifood-website.netlify.app) – Responsive landing page for a modern food delivery service  
+- 🏆 [ITCC 2025 Official Website](https://itcc.hmtiudayana.id) – Event website for the largest IT competition in Bali  
+- 🎮 [ITESEGA 2025 Official Website](https://itesega.hmtiudayana.id) – Official site for ITESEGA competition  
+- 🛠️ [BUILD-IT 2025 Website](https://buildit.hmtiudayana.id) – Tech event website  
+- 💡 [TECART Official Website](https://tecart.my.id) – Creative tech community website  
 
 ---
 
