@@ -61,6 +61,6 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RuneSong-ctrl&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuneSong-ctrl&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" height="150" alt="languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=RuneSong-ctrl&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuneSong-ctrl&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="languages" />
 </div>
