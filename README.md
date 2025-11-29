@@ -45,9 +45,9 @@
 | Project | Role | Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **ITCC 2025** | Official Website | React, Tailwind | [Visit](https://itcc.hmtiudayana.id) |
-| **ITESEGA 2025** | Official Website | Frontend Dev | [Visit](https://itesega.hmtiudayana.id) |
+| **ITESEGA 2025** | Official Website | React, Tailwind  | [Visit](https://itesega.hmtiudayana.id) |
 | **Omnifood** | Landing Page | HTML/CSS/JS | [Visit](https://project-omnifood-website.netlify.app) |
-| **TECART** | Creative Community | Web Design | [Visit](https://tecart.my.id) |
+| **TECART** | Creative Community | React, Tailwind  | [Visit](https://tecart.my.id) |
 
 ### 🧩 Learning Playground
 
